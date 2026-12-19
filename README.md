@@ -69,6 +69,15 @@ roadmap for the prompt library.
 | Photojournalism | Captions, metadata and visual ethics |
 | Press Releases | Media announcements and news adaptation |
 
+## Editorial Guidelines
+
+| Resource | Status |
+|---|---|
+| [Editorial Standards for AI-Assisted Journalism](./guidelines/editorial-standards.md) | Available |
+| Responsible AI Guidelines | In development |
+| Fact-Checking Framework | Planned |
+| Human Editorial Oversight | Planned |
+
 ## Editorial Principles
 
 All resources developed for this project follow
@@ -133,7 +142,7 @@ Indian newsrooms and regional publishing.
 | Milestone | Status |
 |---|---|
 | Project foundation | Complete |
-| Editorial guidelines | Planned |
+| Editorial guidelines | In progress |
 | News writing prompts | Planned |
 | Fact-checking workflows | Planned |
 | News SEO templates | Planned |
