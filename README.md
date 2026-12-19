@@ -74,8 +74,8 @@ roadmap for the prompt library.
 | Resource | Status |
 |---|---|
 | [Editorial Standards for AI-Assisted Journalism](./guidelines/editorial-standards.md) | Available |
-| Responsible AI Guidelines | In development |
-| Fact-Checking Framework | Planned |
+| [Responsible AI Guidelines](./guidelines/responsible-ai.md) | Available |
+| Fact-Checking Framework | In development |
 | Human Editorial Oversight | Planned |
 
 ## Editorial Principles
