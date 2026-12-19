@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/repository-banner.png"
+<img src="./repository-banner.png"
 alt="Newsroom AI Prompts - Practical AI Workflows for Modern Journalism"
 width="100%">
 
