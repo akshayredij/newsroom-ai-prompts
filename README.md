@@ -1,10 +1,10 @@
 <div align="center">
 
-# NEWSROOM AI PROMPTS
+<img src="./assets/repository-banner.png"
+alt="Newsroom AI Prompts - Practical AI Workflows for Modern Journalism"
+width="100%">
 
-### Practical AI Workflows for Modern Journalism
-
-**Journalism · Technology · Editorial Integrity**
+<br>
 
 ![Status](https://img.shields.io/badge/Status-Active_Development-238636?style=for-the-badge)
 ![Focus](https://img.shields.io/badge/Focus-Journalism-B91C1C?style=for-the-badge)
@@ -13,6 +13,10 @@
 
 Created and maintained by
 [Akshay Redij](https://github.com/akshayredij)
+
+[Official Website](https://akshayredij.com/) ·
+[Report an Issue](../../issues) ·
+[Contribute](../../pulls)
 
 </div>
 
