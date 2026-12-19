@@ -71,12 +71,14 @@ roadmap for the prompt library.
 
 ## Editorial Guidelines
 
+The foundational editorial framework establishes the principles governing all AI-assisted journalism resources developed within this project.
+
 | Resource | Status |
 |---|---|
 | [Editorial Standards for AI-Assisted Journalism](./guidelines/editorial-standards.md) | Available |
 | [Responsible AI Guidelines](./guidelines/responsible-ai.md) | Available |
 | [Fact-Checking and Verification Framework](./guidelines/fact-checking.md) | Available |
-| Human Editorial Oversight | In development |
+| [Human Editorial Oversight and Accountability](./guidelines/human-editorial-oversight.md) | Available |
 
 ## Editorial Principles
 
